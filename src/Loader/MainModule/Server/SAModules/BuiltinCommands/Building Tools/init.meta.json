@@ -3,13 +3,6 @@
     "SlimNormalizationData": {
       "SharedString": ""
     },
-    "ExplorerIconContent": {
-      "Content": "None"
-    },
-    "SerializedOverrides": {
-      "BinaryString": ""
-    },
-    "SourceAssetId": 142785488.0,
     "Grip": [
       0.0,
       0.0,
@@ -24,6 +17,13 @@
       0.0,
       1.0
     ],
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SourceAssetId": 142785488.0,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
     "WorldPivotData": {
       "OptionalCFrame": {
         "position": [
