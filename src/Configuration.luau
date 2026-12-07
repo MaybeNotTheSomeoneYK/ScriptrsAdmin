@@ -6,7 +6,7 @@ return {
 		--// To add a new rank, simply copy the "Player" rank and paste it at the end of the "ranks" list.
 		--// Here, let me explain how these little guys works
 		--// So to add admins you have to put your fellow friends username OR userid into the table part after rank name
-		{5,	"Owner",				{"",0}	},
+	{5,	"Owner",				{"",0}	},
 		{4,	"HeadAdministration",	{"",0}	},
 		{3,	"Administrator",		{"",0}	},
 		{2,	"Moderator",			{"",0}	},

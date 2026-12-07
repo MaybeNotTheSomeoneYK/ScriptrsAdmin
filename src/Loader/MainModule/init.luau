@@ -36,6 +36,7 @@ local places = {
 	Server = game.ServerStorage;
 	Client = game.StarterGui;
 	Shared = game.ReplicatedStorage;
+	ClientStarterScript = game.StarterPlayer.StarterPlayerScripts
 }
 return setmetatable({},{
 	__call = function(self,loaderfolder,automatedSettings:boolean?)

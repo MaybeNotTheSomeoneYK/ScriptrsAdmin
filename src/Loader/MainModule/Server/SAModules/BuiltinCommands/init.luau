@@ -333,7 +333,7 @@ return {
 		Rank = 5;
 		Args = {};
 		Func = function(_,_,exec,_)
-			Instance.new("Message",workspace.Terrain).Text = `{exec} is shutting down the server..."`
+			Instance.new("Message",workspace.Terrain).Text = `{exec} is shutting down the server...`
 			wait(3)
 			game.Players:ClearAllChildren()
 		end,

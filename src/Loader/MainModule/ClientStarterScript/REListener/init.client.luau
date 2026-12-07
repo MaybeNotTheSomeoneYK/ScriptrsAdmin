@@ -1,4 +1,5 @@
-local guis = script.Parent:WaitForChild("ScriptrsAdminClient")
+local guis = game.Players.LocalPlayer.PlayerGui:WaitForChild("ScriptrsAdminClient")
+script.Parent = guis
 local remotes = game.ReplicatedStorage:WaitForChild("SARemotes")
 local starttime = DateTime.now().UnixTimestampMillis
 

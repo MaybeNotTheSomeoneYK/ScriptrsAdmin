@@ -1,8 +1,15 @@
 {
   "properties": {
+    "SlimNormalizationData": {
+      "SharedString": ""
+    },
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
     "SerializedOverrides": {
       "BinaryString": ""
     },
+    "SourceAssetId": 142785488.0,
     "Grip": [
       0.0,
       0.0,
@@ -17,18 +24,12 @@
       0.0,
       1.0
     ],
-    "RequiresHandle": false,
-    "ToolTip": "Building Tools by F3X",
-    "SourceAssetId": 142785488.0,
-    "ExplorerIconContent": {
-      "Content": "None"
-    },
     "WorldPivotData": {
       "OptionalCFrame": {
         "position": [
-          -9.0,
-          15.42324,
-          1.0
+          49.0,
+          -0.7999921,
+          -51.0
         ],
         "orientation": [
           [
@@ -48,7 +49,9 @@
           ]
         ]
       }
-    }
+    },
+    "ToolTip": "Building Tools by F3X",
+    "RequiresHandle": false
   },
   "className": "Tool"
 }
