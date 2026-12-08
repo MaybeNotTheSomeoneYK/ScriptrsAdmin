@@ -1,29 +1,5 @@
 {
   "properties": {
-    "SlimNormalizationData": {
-      "SharedString": ""
-    },
-    "Grip": [
-      0.0,
-      0.0,
-      0.4000000059604645,
-      1.0,
-      0.0,
-      0.0,
-      0.0,
-      1.0,
-      0.0,
-      0.0,
-      0.0,
-      1.0
-    ],
-    "ExplorerIconContent": {
-      "Content": "None"
-    },
-    "SourceAssetId": 142785488.0,
-    "SerializedOverrides": {
-      "BinaryString": ""
-    },
     "WorldPivotData": {
       "OptionalCFrame": {
         "position": [
@@ -50,8 +26,32 @@
         ]
       }
     },
+    "Grip": [
+      0.0,
+      0.0,
+      0.4000000059604645,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "SlimNormalizationData": {
+      "SharedString": ""
+    },
+    "RequiresHandle": false,
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
     "ToolTip": "Building Tools by F3X",
-    "RequiresHandle": false
+    "SourceAssetId": 142785488.0
   },
   "className": "Tool"
 }

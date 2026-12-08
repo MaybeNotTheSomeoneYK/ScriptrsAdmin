@@ -1,0 +1,9 @@
+{
+  "className": "NumberValue",
+  "properties": {
+    "Value": 5.5,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  }
+}

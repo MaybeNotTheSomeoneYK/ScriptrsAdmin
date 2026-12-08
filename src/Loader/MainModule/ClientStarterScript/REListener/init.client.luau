@@ -36,7 +36,7 @@ local actions = {
 		for _,i in tweens do
 			i:Play()
 		end
-		task.delay(90,function()
+		task.delay(5,function()
 			game.TweenService:Create(notice,TweenInfo.new(.7),{AnchorPoint = Vector2.new(0,1)}):Play()
 			game.Debris:AddItem(notice,.7)
 		end)
