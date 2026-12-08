@@ -1,5 +1,6 @@
 local api = _G.ScriptrsAdminMain
-local con = {}
+local con = {} :: {RBXScriptConnection}
+local plrToLastAnnounced = {} :: {[number]:number}
 
 return {
 	help = {
@@ -61,7 +62,9 @@ return {
 		Rank = 1;
 		Args = {"Text"};
 		Func = function(self:{any}, undo: boolean, exec: Player, args: {any})
+			if plrToLastAnnounced[exec.UserId] and workspace:GetServerTimeNow()-plrToLastAnnounced[exec.UserId] < 60 then return false,`Cannot send another serverwide message right now, please wait ≈{math.round((60-(workspace:GetServerTimeNow()-plrToLastAnnounced[exec.UserId]))*10)/10}s` end
 			api.shared.SARemotes.AnnounceClient:FireAllClients(`{exec.DisplayName} (@{exec.Name})\n[ {api.serveradmins[exec.UserId]} / {require(api.server.SAModules.GetRankInfo)(api.serveradmins[exec.UserId])[2]} ]\n\n{args[1]}`)
+			plrToLastAnnounced[exec.UserId] = workspace:GetServerTimeNow()
 			return true,"Announced"
 		end,
 	};
@@ -72,7 +75,9 @@ return {
 		Rank = 1;
 		Args = {"Text"};
 		Func = function(self:{any}, undo: boolean, exec: Player, args: {any})
+			if plrToLastAnnounced[exec.UserId] and workspace:GetServerTimeNow()-plrToLastAnnounced[exec.UserId] < 60 then return false,`Cannot send another serverwide message right now, please wait ≈{math.round((60-(workspace:GetServerTimeNow()-plrToLastAnnounced[exec.UserId]))*10)/10}s` end
 			api.shared.SARemotes.HintClient:FireAllClients(`{exec.DisplayName} (@{exec.Name}): {args[1]}`)
+			plrToLastAnnounced[exec.UserId] = workspace:GetServerTimeNow()
 			return true,"Announced"
 		end,
 	};
